@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Setjhaba Se Maketse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Workplace</h1>
+  </header>
+
+  <main>
+    <section id="loginSection">
+      <h2>Login</h2>
+      <form id="adminLoginForm">
+        <input type="password" id="adminPin" placeholder="Enter Admin PIN" required>
+        <button type="submit">Login</button>
+      </form>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section id="adminPanel" style="display:none;">
+      <h2>All Applicants</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>ID Number</th>
+            <th>Grade</th>
+            <th>Marks</th>
+            <th>Reference</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="applicantsTable"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Setjhaba Se Maketse School</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

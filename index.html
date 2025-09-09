@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setjhaba Se Maketse - Admissions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Setjhaba Se Maketse School</h1>
+    <p>Botshabelo</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Apply for Admission</h2>
+      <form id="applyForm">
+        <input type="text" id="fullName" placeholder="Full Name" required>
+        <input type="text" id="idNumber" placeholder="ID Number" required>
+        <select id="grade" required>
+          <option value="">Select Grade</option>
+          <option>Grade 0</option>
+          <option>Grade 1</option>
+          <option>Grade 2</option>
+          <option>Grade 3</option>
+          <option>Grade 4</option>
+          <option>Grade 5</option>
+          <option>Grade 6</option>
+          <option>Grade 7</option>
+          <option>Grade 8</option>
+          <option>Grade 9</option>
+          <option>Grade 10</option>
+          <option>Grade 11</option>
+          <option>Grade 12</option>
+        </select>
+        <input type="text" id="marks" placeholder="Previous Grade Marks (optional)">
+        <button type="submit">Submit Application</button>
+      </form>
+      <p id="referenceResult"></p>
+    </section>
+
+    <section>
+      <h2>Check My Application Status</h2>
+      <form id="statusForm">
+        <input type="text" id="statusIdNumber" placeholder="ID Number" required>
+        <input type="text" id="statusReference" placeholder="Reference Number" required>
+        <button type="submit">Check Status</button>
+      </form>
+      <p id="statusResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Setjhaba Se Maketse School</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
